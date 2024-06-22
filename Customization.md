@@ -33,30 +33,11 @@ To create a new Inserter or Conveyor Belt in Factory'I/O, follow these steps:
 
 ### Step 2: Define Inserter Parameters
 
-Here is an exemple for an :
-
-```json
-{
-  "id": "custom_inserter",
-  "useEnergy": true,
-  "affectedByRedstone": true,
-  "energyCapacity": 25000,
-  "energyTransferRate": 5000,
-  "energyConsumption": 300,
-  "grabDistance": 1,
-  "cooldownBetweenActions": 400,
-  "preferredItemCountPerAction": 1,
-
-  
-}
-```
-
 Use the following template as a starting point for defining parameters for your inserter:
 
 ```json
 {
   "id": "custom_inserter",
-  "name": "Custom Inserter",
   "useEnergy": true,
   "affectedByRedstone": true,
   "energyCapacity": 25000,
@@ -65,6 +46,10 @@ Use the following template as a starting point for defining parameters for your 
   "grabDistance": 1,
   "cooldownBetweenActions": 400,
   "preferredItemCountPerAction": 1
+  "translations": {
+    "en_us": "Custom Inserter"
+    "fr_fr": "Bras robotisé personnalisé",
+  }
 }
 ```
 
