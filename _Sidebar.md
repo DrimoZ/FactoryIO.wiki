@@ -7,6 +7,8 @@
     * [Editing Default Inserters](Customization#editing-default-inserters)
     * [Editing Default Conveyor Belts](Customization#editing-default-conveyor-belts)
   * [Creating New Inserters and Conveyor Belts](Customization#creating-new-inserters-and-conveyor-belts)
+    * [Inserters](Customization#inserters)
+    * [Conveyor Belts](Customization#conveyor-belts)
     * [Applying Changes](Customization#applying-changes)
       * [Troubleshooting](Customization#troubleshooting-customizations)
 * [Troubleshooting](Troubleshooting)
