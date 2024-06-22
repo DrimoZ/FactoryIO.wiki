@@ -1,39 +1,16 @@
 # Customization
 
-Factory'I/O allows extensive customization of its key features, Conveyor Belts and Inserters, through JSON files. These files can be edited to adjust various attributes, enabling you to tailor the mod to your specific needs.
+Factory'I/O offers extensive customization options through TOML and JSON configuration files. This allows you to control the creation and settings of default inserters and conveyors, as well as create entirely new ones tailored to your needs.
 
-## Customization Overview
+## TOML Configuration
 
-### JSON Configuration Files
+### Enabling/Disabling Default Inserters and Conveyors
 
-The mod uses JSON files located in the `config/factoryio` folder. These files control the behavior and properties of Conveyor Belts and Inserters.
+By editing the `common-configs.toml` file located in `config/factory_io`, you can enable or disable the creation of default inserters and conveyors.
 
-### Editing JSON Files
+#### Example `common-configs.toml`
 
-1. Navigate to the `config/factoryio` folder in your Minecraft directory.
-2. Open the desired JSON file with a text editor.
-3. Modify the attributes as needed.
-4. Save the file and restart Minecraft for the changes to take effect.
-
-## Conveyor Belts
-
-Conveyor Belts are used to transport items across your factory. You can customize their speed and direction.
-
-### Configuration File
-
-- **Path:** `config/factoryio/conveyorBelt.json`
-
-### JSON Attributes
-
-- **speed:** Sets the speed of the conveyor belt.
-- **direction:** Sets the direction of item movement (e.g., north, south, east, west).
-
-### Example JSON
-
-```json
-{
-  "conveyorBelt": {
-    "speed": "1.5",
-    "direction": "north"
-  }
-}
+```toml
+[common]
+enable_default_inserters = true
+enable_default_conveyors = true
