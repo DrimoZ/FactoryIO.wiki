@@ -67,3 +67,15 @@ Refer to the following parameters to customize inserter behavior (`config/factor
   "cooldownBetweenActions": 400,
   "preferredItemCountPerAction": 1
 }
+
+id: Unique identifier for the inserter.
+name: Display name of the inserter.
+useEnergy: Boolean indicating if the inserter uses energy.
+affectedByRedstone: Boolean for redstone control.
+energyCapacity: Maximum energy capacity.
+energyTransferRate: Rate of energy transfer.
+energyConsumption: Energy consumption per operation.
+grabDistance: Reach distance for grabbing items.
+cooldownBetweenActions: Time delay between consecutive actions.
+preferredItemCountPerAction: Number of items preferred per action.
+Explore more customization options and adjust parameters to suit your factory automation needs in Factory'I/O.
