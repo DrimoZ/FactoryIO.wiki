@@ -1,1 +1,11 @@
-a
+* [Home](Home)
+* [Customization](Customization)
+  * [Default Inserters and Conveyors](Customization#default-inserters-and-conveyors)
+    * [Enabling/Disabling Default Inserters and Conveyors](Customization#enablingdisabling-default-inserters-and-conveyors)
+    * [Editing Default Inserters](Customization#editing-default-inserters)
+    * [Editing Default Conveyors](Customization#editing-default-conveyors)
+  * [Creating New Inserters and Conveyors](Customization#creating-new-inserters-and-conveyors)
+  * [Applying Changes](Customization#applying-changes)
+  * [Troubleshooting Customizations](Customization#troubleshooting-customizations)
+* [Troubleshooting](Troubleshooting)
+* [Community](Community)
