@@ -6,6 +6,6 @@
     * [Editing Default Conveyors](Customization#editing-default-conveyors)
   * [Creating New Inserters and Conveyors](Customization#creating-new-inserters-and-conveyors)
     * [Applying Changes](Customization#applying-changes)
-      * [Troubleshooting Customizations](Customization#troubleshooting-customizations)
+      * [Troubleshooting](Customization#troubleshooting-customizations)
 * [Troubleshooting](Troubleshooting)
 * [Community](Community)
