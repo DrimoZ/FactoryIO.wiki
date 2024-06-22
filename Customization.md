@@ -13,38 +13,15 @@ _Adjust the values (true or false) as needed to enable or disable._
 ### Editing Default Inserters
 To customize a default inserter, create a new JSON file in the config/factory_io/inserters/ directory with the same ID as the default inserter you wish to modify.
 
-#### Example: Custom Inserter JSON
-Suppose you want to customize the default inserter with ID basic_inserter. Create a file named `basic_inserter.json` in `config/factory_io/inserters/` :
+### Editing Default Conveyors
+To customize a default conveyor, create a new JSON file in the config/factory_io/conveyors/ directory with the same ID as the default conveyor you wish to modify.
 
-```json
-{
-  "id": "basic_inserter",
+## Creating new Inserters and Conveyors
 
-  "useEnergy": true,
-  "filterable": false,
-  "affectedByRedstone": true,
-
-  "energyCapacity": 25000,
-  "energyTransferRate": 5000,
-  "energyConsumption": 300,
-
-  "grabDistance": 1,
-
-  "cooldownBetweenActions": 400,
-  "preferredItemCountPerAction": 1
-
-  "translations": {
-    "en_us": "Basic Inserter"
-    "fr_fr": "Bras Robotisé Basique",  
-  }
-}
-```
-
-
-## Applying Changes
+### Applying Changes
 After editing and saving the TOML and JSON files, restart Minecraft to apply the changes. Your custom settings for inserters and conveyors will now be active in your Factory'I/O game.
 
-### Troubleshooting Customizations
+#### Troubleshooting Customizations
 If your customizations do not take effect in-game, ensure:
 
 1. **File Paths**: JSON files are correctly placed in config/factory_io/inserters/ or config/factory_io/conveyors/.
