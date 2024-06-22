@@ -18,7 +18,24 @@ Suppose you want to customize the default inserter with ID basic_inserter. Creat
 
 ```json
 {
-  "pickupSpeed": "2.5",
-  "dropoffSpeed": "1.8"
+  "id": "basic_inserter",
+
+  "useEnergy": true,
+  "filterable": false,
+  "affectedByRedstone": true,
+
+  "energyCapacity": 25000,
+  "energyTransferRate": 5000,
+  "energyConsumption": 300,
+
+  "grabDistance": 1,
+
+  "cooldownBetweenActions": 400,
+  "preferredItemCountPerAction": 1
+
+  "translations": {
+    "en_us": "Basic Inserter"
+    "fr_fr": "Bras robotisé basique",  
+  }
 }
 ```
