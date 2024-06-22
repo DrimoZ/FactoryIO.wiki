@@ -1,6 +1,4 @@
-# Inserters
-
-Inserters in Factory'I/O are essential components for automating item transport within your factory setups. This page covers their general uses, specifications, and customization options through JSON parameters.
+Inserters in Factory'I/O are essential for automating item transport within your factory setups. This page covers their general uses, specifications, and customization options through JSON parameters.
 
 ## General Uses
 
@@ -11,17 +9,42 @@ Inserters are primarily used to:
 
 ## Specifications
 
-Inserters in Factory'I/O come with the following specifications:
-- **Grab Distance**: Determines how far the inserter can reach to pick up and drop off items.
-- **Energy Usage**: Some inserters require energy to operate, with configurable energy consumption rates.
-- **Redstone Control**: Can be configured to respond to redstone signals, enabling conditional item transfers.
-- **Speed and Efficiency**: Parameters dictate the speed of item transfer and any efficiency modifiers.
+Inserters in Factory'I/O come in various types, each with unique characteristics:
 
-### Example Inserter Types
-![Inserter Example](path/to/inserter/example/image.png)
-- **Basic Inserter**: Simple inserter with standard grab distance and energy consumption.
-- **High-Speed Inserter**: Faster transfer rate with higher energy consumption.
-- **Redstone-Controlled Inserter**: Operates based on redstone signals, with adjustable parameters.
+### Burner Inserter
+![Burner Inserter](path/to/burner/inserter/image.png)
+- **Description**: Burns fuels instead of energy to operate.
+- **Usage**: Ideal for setups without access to energy sources.
+
+### Inserter
+![Inserter](path/to/inserter/image.png)
+- **Description**: Basic inserter that operates using energy.
+- **Usage**: Versatile for general item handling tasks.
+
+### Filter Inserter
+![Filter Inserter](path/to/filter/inserter/image.png)
+- **Description**: Includes a 5-item filter (whitelist/blacklist) for specific item handling.
+- **Usage**: Ensures precise item sorting and handling.
+
+### Long Handed Inserter
+![Long Handed Inserter](path/to/long/inserter/image.png)
+- **Description**: Grabs items from 2 blocks away, extending reach capabilities.
+- **Usage**: Useful for longer reach requirements in production lines.
+
+### Fast Inserter
+![Fast Inserter](path/to/fast/inserter/image.png)
+- **Description**: Operates faster than basic inserters, enhancing item transfer speed.
+- **Usage**: Increases efficiency in high-throughput production environments.
+
+### Stack Inserter
+![Stack Inserter](path/to/stack/inserter/image.png)
+- **Description**: Grabs and moves multiple items per operation (typically 3 items).
+- **Usage**: Efficiently handles large quantities of items, reducing operational cycles.
+
+### Stack Filter Inserter
+![Stack Filter Inserter](path/to/stack/filter/inserter/image.png)
+- **Description**: Combines the capabilities of both stack and filter inserters.
+- **Usage**: Enables efficient handling and sorting of multiple items with specific filtering.
 
 ## Customization through JSON Parameters
 
