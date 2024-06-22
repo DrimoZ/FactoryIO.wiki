@@ -11,7 +11,7 @@ We would like to thank our community for their support and contributions to Fact
 
 ### License
 
-Factory'I/O is licensed under [MIT License](https://opensource.org/licenses/MIT). See our [LICENSE](LICENSE) file for more details.
+Factory'I/O is licensed under [MIT License](https://opensource.org/licenses/MIT). See our [LICENSE](https://github.com/DrimoZ/FactoryIO/blob/master/LICENSE) file for more details.
 
 ---
 
