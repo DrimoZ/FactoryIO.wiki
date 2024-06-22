@@ -53,6 +53,8 @@ Use the following template as a starting point for defining parameters for your 
 }
 ```
 
+For a complete list of parameters and their usage, refer to the [Inserters Parameters Wiki Page](https://github.com/DrimoZ/FactoryIO/wiki/Customization/Inserters#Parameters) on our wiki.
+
 ### Step 3: Add Textures
 
 1. Locate the textures folder for inserters at `assets/factory_io/textures/block/inserters/`.
