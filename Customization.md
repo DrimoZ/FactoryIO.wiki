@@ -62,6 +62,10 @@ For a complete list of parameters and their usage, refer to the [Inserters Param
   - `custom_inserter.png` : Texture for the enabled inserter.
   - `custom_inserter_disabled.png` (if `affectedByRedstone` is `true`) : Texture for the disabled inserter when affected by redstone.
 
+## Conveyor Belts
+
+WIP
+
 
 ## Applying Changes
 After editing and saving the TOML and JSON files, restart Minecraft to apply the changes. Your custom settings for inserters and conveyor belts will now be active in your Factory'I/O game.
