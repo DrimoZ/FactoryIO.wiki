@@ -6,7 +6,7 @@ Welcome to the Factory'I/O community! Here are some ways you can get involved an
 
 Join our Discord server to chat with other players, ask questions, and get the latest updates:
 
-[Join Factory'I/O Discord](https://discord.gg/your-discord-invite-link)
+[Join Factory'I/O Discord](https://discord.gg/b8ZutEfWyV)
 
 ## GitHub Issues
 
