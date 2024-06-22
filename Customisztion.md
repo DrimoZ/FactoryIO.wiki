@@ -35,7 +35,7 @@ Suppose you want to customize the default inserter with ID basic_inserter. Creat
 
   "translations": {
     "en_us": "Basic Inserter"
-    "fr_fr": "Bras robotisé basique",  
+    "fr_fr": "Bras Robotisé Basique",  
   }
 }
 ```
