@@ -9,10 +9,15 @@ By editing the `factory_io-common.toml` file located in `config/factory_io`, you
 _Adjust the values (true or false) as needed to enable or disable._
 
 ## Editing Default Inserters
-To customize a default inserter, create a new JSON file in the config/factory_io/inserters/ directory with the same ID as the default inserter you wish to modify.
+- Create a new JSON file in the config/factory_io/inserters/ directory.
+- Name the JSON file with the same ID as the default inserteryou wish to modify.
+[Learn more about creating JSON files for inserter](https://github.com/DrimoZ/FactoryIO/wiki/Customization#creating-new-inserters-and-conveyors).
 
 ## Editing Default Conveyors
-To customize a default conveyor, create a new JSON file in the config/factory_io/conveyors/ directory with the same ID as the default conveyor you wish to modify.
+- Create a new JSON file in the config/factory_io/conveyors/ directory.
+- Name the JSON file with the same ID as the default conveyor you wish to modify.
+[Learn more about creating JSON files for conveyors](https://github.com/DrimoZ/FactoryIO/wiki/Customization#creating-new-inserters-and-conveyors).
+
 
 # Creating new Inserters and Conveyors
 
