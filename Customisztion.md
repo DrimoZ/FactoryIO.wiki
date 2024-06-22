@@ -7,4 +7,5 @@ Factory'I/O offers extensive customization options through TOML and JSON configu
 ### Enabling/Disabling Default Inserters and Conveyors
 
 By editing the `factory_io-common.toml` file located in `config/factory_io`, you can enable or disable the creation of default inserters and conveyors. 
+
 _Adjust the values (true or false) as needed to enable or disable default inserters and conveyors._
