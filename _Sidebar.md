@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Inserters](Inserters)
-* [Conveyor Belts](Conveyor_Belts)
+* [Conveyor Belts](ConveyorBelts)
 * [Customization](Customization)
   * [Default Inserters and Conveyor Belts](Customization#default-inserters-and-conveyor-belts)
     * [Enabling/Disabling Default Inserters and Conveyor Belts](Customization#enablingdisabling-default-inserters-and-conveyor-belts)
