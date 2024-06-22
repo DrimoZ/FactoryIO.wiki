@@ -39,3 +39,16 @@ Suppose you want to customize the default inserter with ID basic_inserter. Creat
   }
 }
 ```
+
+
+## Applying Changes
+After editing and saving the TOML and JSON files, restart Minecraft to apply the changes. Your custom settings for inserters and conveyors will now be active in your Factory'I/O game.
+
+### Troubleshooting Customizations
+If your customizations do not take effect in-game, ensure:
+
+1. **File Paths**: JSON files are correctly placed in config/factory_io/inserters/ or config/factory_io/conveyors/.
+2. **Syntax**: JSON files have correct syntax without any errors.
+3. **Mod Compatibility**: Ensure your custom configurations are compatible with the current version of Factory'I/O.
+
+For additional help, refer to the [Troubleshooting](https://github.com/DrimoZ/FactoryIO/wiki/Troubleshooting) page or seek assistance in our [Community](https://github.com/DrimoZ/FactoryIO/wiki/Community).
