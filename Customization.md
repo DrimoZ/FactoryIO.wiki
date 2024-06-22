@@ -1,5 +1,3 @@
-# Customization
-
 Factory'I/O offers extensive customization options through TOML and JSON configuration files. This allows you to control the creation and settings of default inserters and conveyors, as well as create entirely new ones tailored to your needs.
 
 ## Default Inserters and Conveyors
