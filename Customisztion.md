@@ -10,8 +10,15 @@ By editing the `factory_io-common.toml` file located in `config/factory_io`, you
 
 _Adjust the values (true or false) as needed to enable or disable._
 
-###Editing Default Inserters
+### Editing Default Inserters
 To customize a default inserter, create a new JSON file in the config/factory_io/inserters/ directory with the same ID as the default inserter you wish to modify.
 
 #### Example: Custom Inserter JSON
-Suppose you want to customize the default inserter with ID basic_inserter. Create a file named `basic_inserter.json` in `config/factory_io/inserters/`:
+Suppose you want to customize the default inserter with ID basic_inserter. Create a file named `basic_inserter.json` in `config/factory_io/inserters/` :
+
+```json
+{
+  "pickupSpeed": "2.5",
+  "dropoffSpeed": "1.8"
+}
+```
