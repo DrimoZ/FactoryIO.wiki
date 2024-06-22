@@ -1,6 +1,6 @@
 * [Home](Home)
-* [Inserter](Inserter)
-* [Conveyor](Conveyor)
+* [Inserters](Inserters)
+* [Conveyors](Conveyors)
 * [Customization](Customization)
   * [Default Inserters and Conveyors](Customization#default-inserters-and-conveyors)
     * [Enabling/Disabling Default Inserters and Conveyors](Customization#enablingdisabling-default-inserters-and-conveyors)
