@@ -67,6 +67,7 @@ Refer to the following parameters to customize inserter behavior (`config/factor
   "cooldownBetweenActions": 400,
   "preferredItemCountPerAction": 1
 }
+```
 
 id: Unique identifier for the inserter.
 name: Display name of the inserter.
