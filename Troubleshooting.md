@@ -45,6 +45,6 @@ Here are solutions to common issues users may encounter while using Factory'I/O:
 
 If you encounter issues not listed here or need further assistance, please:
 
-- Join our [Discord server](https://discord.gg/your-discord-invite-link) for community support.
-- Visit the [GitHub issues page](https://github.com/yourusername/FactoryIO/issues) to report bugs or seek help from developers.
+- Join our [Discord server](https://discord.gg/b8ZutEfWyV) for community support.
+- Visit the [GitHub issues page](https://github.com/DrimoZ/FactoryIO/issues) to report bugs or seek help from developers.
 - Check the [Community](Community) page for more ways to connect and get assistance.
