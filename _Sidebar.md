@@ -1,15 +1,19 @@
-* [Home](Home)
-* [Inserters](Inserters)
-* [Conveyor Belts](Conveyor-Belts)
-* [Customization](Customization)
-  * [Default Inserters and Conveyor Belts](Customization#default-inserters-and-conveyor-belts)
-    * [Enabling/Disabling Default Inserters and Conveyor Belts](Customization#enablingdisabling-default-inserters-and-conveyor-belts)
-    * [Editing Default Inserters](Customization#editing-default-inserters)
-    * [Editing Default Conveyor Belts](Customization#editing-default-conveyor-belts)
-  * [Creating New Inserters and Conveyor Belts](Customization#creating-new-inserters-and-conveyor-belts)
-    * [Inserters](Customization#inserters)
-    * [Conveyor Belts](Customization#conveyor-belts)
-    * [Applying Changes](Customization#applying-changes)
-      * [Troubleshooting](Customization#troubleshooting-customizations)
-* [Troubleshooting](Troubleshooting)
-* [Community](Community)
+**[Home](Home)**
+
+**Playing**
+- [Getting Started](Getting-Started)
+- [Inserters](Inserters)
+- [Transport Belts](Transport-Belts)
+- [Filters and Redstone](Filters-and-Redstone)
+- [Upgrades](Upgrades)
+
+**Running it**
+- [Configuration](Configuration)
+- [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting)
+
+**Extending it**
+- [Datapack Guide](Datapack-Guide)
+
+**Elsewhere**
+- [Community](Community)

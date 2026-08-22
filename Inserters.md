@@ -1,82 +1,63 @@
-Inserters in Factory'I/O are essential for automating item transport within your factory setups. This page covers their general uses, specifications, and customization options through JSON parameters.
+# Inserters
 
-## General Uses
+An inserter takes items out of the block behind it and puts them into the block in front.
+Everything else is a variation on how fast, how far, and how selectively.
 
-Inserters are primarily used to:
-- Automatically transfer items between machines and containers.
-- Facilitate assembly and production lines by streamlining item movement.
-- Respond to redstone signals for conditional item transfer operations.
+| Inserter | Items/s | Reach | Hand | Filters | Upgrade slots | Power |
+|---|---|---|---|---|---|---|
+| Burner | 0.59 | 1 | 1 | — | 1 | fuel |
+| Inserter | 0.83 | 1 | 1 | — | 2 | 8 FE/t |
+| Long Handed | 1.25 | 2 | 1 | — | 2 | 10 FE/t |
+| Filter | 0.83 | 1 | 1 | yes | 2 | 10 FE/t |
+| Fast | 2.50 | 1 | 1 | — | 3 | 25 FE/t |
+| Stack | 7.50 | 1 | 3 | — | 4 | 35 FE/t |
+| Stack Filter | 7.50 | 1 | 3 | yes | 4 | 40 FE/t |
 
-## Specifications
+Throughput sits within 8 % of Factorio's, converted to 20 ticks per second.
 
-Inserters in Factory'I/O come in various types, each with unique characteristics:
+## The three things that differ
 
-### Burner Inserter
-![Burner Inserter](path/to/burner/inserter/image.png)
-- **Description**: Burns fuels instead of energy to operate.
-- **Usage**: Ideal for setups without access to energy sources.
+**Hand size** is how many items move per swing. Only the stack variants carry more than one, and
+it is what makes them worth their cost far more than raw speed does.
 
-### Inserter
-![Inserter](path/to/inserter/image.png)
-- **Description**: Basic inserter that operates using energy.
-- **Usage**: Versatile for general item handling tasks.
+**Reach** is how far behind and in front the inserter looks. Only the Long Handed reaches two
+blocks, which lets it skip over a belt to take from what is behind it.
 
-### Filter Inserter
-![Filter Inserter](path/to/filter/inserter/image.png)
-- **Description**: Includes a 5-item filter (whitelist/blacklist) for specific item handling.
-- **Usage**: Ensures precise item sorting and handling.
+**Filtering** decides whether the machine has a filter panel at all. See
+[Filters and Redstone](Filters-and-Redstone).
 
-### Long Handed Inserter
-![Long Handed Inserter](path/to/long/inserter/image.png)
-- **Description**: Grabs items from 2 blocks away, extending reach capabilities.
-- **Usage**: Useful for longer reach requirements in production lines.
+## Crafting
 
-### Fast Inserter
-![Fast Inserter](path/to/fast/inserter/image.png)
-- **Description**: Operates faster than basic inserters, enhancing item transfer speed.
-- **Usage**: Increases efficiency in high-throughput production environments.
+The seven form a chain, each built from the previous one:
 
-### Stack Inserter
-![Stack Inserter](path/to/stack/inserter/image.png)
-- **Description**: Grabs and moves multiple items per operation (typically 3 items).
-- **Usage**: Efficiently handles large quantities of items, reducing operational cycles.
-
-### Stack Filter Inserter
-![Stack Filter Inserter](path/to/stack/filter/inserter/image.png)
-- **Description**: Combines the capabilities of both stack and filter inserters.
-- **Usage**: Enables efficient handling and sorting of multiple items with specific filtering.
-
-## Customization through JSON Parameters
-
-To customize inserters in Factory'I/O, modify their behavior using JSON configuration files. Below are some parameters you can adjust:
-
-### JSON Parameters
-
-Refer to the following parameters to customize inserter behavior (`config/factory_io/inserters/`):
-
-```json
-{
-  "id": "custom_inserter",
-  "name": "Custom Inserter",
-  "useEnergy": true,
-  "affectedByRedstone": true,
-  "energyCapacity": 25000,
-  "energyTransferRate": 5000,
-  "energyConsumption": 300,
-  "grabDistance": 1,
-  "cooldownBetweenActions": 400,
-  "preferredItemCountPerAction": 1
-}
+```
+burner_inserter ──▶ inserter ──┬──▶ long_handed_inserter
+                               ├──▶ fast_inserter ──▶ stack_inserter ──▶ stack_filter_inserter
+                               └──▶ filter_inserter
 ```
 
-id: Unique identifier for the inserter.
-name: Display name of the inserter.
-useEnergy: Boolean indicating if the inserter uses energy.
-affectedByRedstone: Boolean for redstone control.
-energyCapacity: Maximum energy capacity.
-energyTransferRate: Rate of energy transfer.
-energyConsumption: Energy consumption per operation.
-grabDistance: Reach distance for grabbing items.
-cooldownBetweenActions: Time delay between consecutive actions.
-preferredItemCountPerAction: Number of items preferred per action.
-Explore more customization options and adjust parameters to suit your factory automation needs in Factory'I/O.
+The comparator is the brick of the filtering models — it is the vanilla part that reads and
+compares — and redstone paying for speed is why the fast line costs what it does.
+
+## Fuel, for the burner
+
+The burner keeps a burn-time reserve and tops it up **from the chest it is already taking from**,
+below a threshold. It consumes one fuel item at a time, only when the previous is spent, the way
+a vanilla furnace does.
+
+Fuel comes from the `factor_io:inserter_fuel` tag. A fuel richer than the reserve can hold is
+refused rather than clipped, so nothing burns away unused.
+
+## Energy, for the rest
+
+Cost is expressed **per swing**, and a swing's duration is what a Speed module shortens. A faster
+inserter therefore costs the same per item and more per second — that is the trade, and it is
+deliberate.
+
+Energy is accepted on **all six faces**.
+
+## What it will not do
+
+Inserters read block inventories. They ignore **items lying on the ground, minecarts and
+entities**. A chest, a furnace, a belt, another mod's machine — anything exposing an
+`IItemHandler` — all work.
